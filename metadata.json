@@ -1,0 +1,6 @@
+{
+  "name": "HealthLedger",
+  "description": "A decentralized community health insurance pool platform on Stellar Soroban with community voting and IPFS claim verification.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
